@@ -68,7 +68,7 @@ html {
 body {
   margin: 0;
   color: var(--ink);
-  background: var(--paper);
+  background: #f7f2e8;
   font-family: var(--sans);
   font-size: 1.0625rem;
   line-height: 1.55;
@@ -181,6 +181,7 @@ a:hover {
   position: relative;
   min-height: 26rem;
   background: #146edb center / cover no-repeat url("images/hero.jpg");
+  border-bottom: 3px solid #1f2a44;
 }
 
 .langs {
@@ -231,12 +232,12 @@ a:hover {
 
 .band h1 {
   text-align: center;
-  color: var(--blue);
+  color: #1f2a44;
   font-size: clamp(2rem, 4.6vw, 3rem);
 }
 
 .tours {
-  max-width: var(--wrap);
+  max-width: 56rem;
   margin: 0 auto;
   padding: 1.2rem 1.1rem 2rem;
   display: grid;
@@ -253,7 +254,7 @@ a:hover {
 .card img {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
 }
 
@@ -404,6 +405,13 @@ a:hover {
 
 .contact-bar a:hover {
   color: #fff;
+}
+
+.contact-bar h2 {
+  margin: 0 0 0.6rem;
+  color: #fff;
+  font-family: var(--display);
+  font-size: clamp(1.35rem, 2.4vw, 1.8rem);
 }
 
 .contact-bar p {
@@ -584,10 +592,6 @@ a:hover {
     min-height: 39rem;
   }
 
-  .tours {
-    grid-template-columns: 1fr 1fr;
-    gap: 2rem;
-  }
 }
 
 @media (max-width: 799px) {
