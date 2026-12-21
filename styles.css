@@ -133,9 +133,9 @@ body::after {
   display: inline-block;
   width: min(12.5rem, 68vw);
   max-width: 100%;
-  background: #0a1028;
+  background: transparent;
   border: 1px solid #d7b45e;
-  border-radius: 1.2rem;
+  border-radius: 50%;
   overflow: hidden;
   box-shadow:
     0 0 0 4px rgba(244, 230, 204, 0.4),
