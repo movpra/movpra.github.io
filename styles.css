@@ -131,21 +131,25 @@ body::after {
 
 .brand-plate {
   display: inline-block;
+  width: min(12.5rem, 68vw);
   max-width: 100%;
-  background: var(--ink);
+  background: #0a1028;
   border: 1px solid #d7b45e;
-  padding: 0.72rem 1.2rem 0.62rem;
-  box-shadow: 0 10px 22px rgba(27, 42, 65, 0.16);
+  border-radius: 1.2rem;
+  overflow: hidden;
+  box-shadow:
+    0 0 0 4px rgba(244, 230, 204, 0.4),
+    0 12px 26px rgba(27, 42, 65, 0.22);
 }
 
 .brand-plate h1 {
   margin: 0;
-  line-height: 1;
+  line-height: 0;
 }
 
 .brand-plate img {
   display: block;
-  width: min(12.5rem, 68vw);
+  width: 100%;
   height: auto;
 }
 

@@ -109,7 +109,7 @@ a:hover {
 .topbar-inner {
   max-width: var(--wrap);
   margin: 0 auto;
-  padding: 0.7rem 1.1rem;
+  padding: 0.5rem 1.1rem;
   display: flex;
   align-items: center;
   gap: 1rem;
@@ -122,8 +122,12 @@ a:hover {
 }
 
 .logo img {
-  width: 9.5rem;
-  height: auto;
+  width: 6.4rem;
+  height: 6.4rem;
+  object-fit: cover;
+  border-radius: 0.9rem;
+  border: 1px solid #f0d48a;
+  box-shadow: 0 4px 12px rgba(11, 28, 48, 0.22);
 }
 
 .nav-toggle {
@@ -625,7 +629,9 @@ a:hover {
   }
 
   .logo img {
-    width: 7rem;
+    width: 4.6rem;
+    height: 4.6rem;
+    border-radius: 0.7rem;
   }
 
   .phone {
